@@ -1,14 +1,14 @@
 import React from "react";
-import NavBar from "./components/Navbar";
+import NavBar from "./components/NavBar";
 import Home from "./components/Home";
 import MeuPerfil from "./components/MeuPerfil";
-import Footer from ".components/Footer";
+import Footer from "./components/Footer";
 import "./index.css";
 
 export default function App() {
 return(
    <div clasname="font-sans">
-    <Navbar />
+    <NavBar />
     <Home />
     <MeuPerfil />
     <Footer/>
